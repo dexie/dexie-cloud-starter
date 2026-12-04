@@ -18,9 +18,9 @@
     "@emotion/cache": "^11.14.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@mui/icons-material": "^9.5.0",
-    "@mui/material": "^9.5.0",
-    "@mui/material-nextjs": "^9.5.0",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "@mui/material-nextjs": "^9.6.0",
     "@tiptap/extension-code-block-lowlight": "^3.35.0",
     "@tiptap/extension-collaboration": "^3.35.0",
     "@tiptap/extension-image": "^3.35.0",
@@ -48,7 +48,7 @@
     "yjs": "^13.6.33",
     "@tiptap/extension-collaboration-caret": "^3.35.0",
     "@tiptap/core": "^3.35.0",
-    "@mui/system": "^9.5.0",
+    "@mui/system": "^9.6.0",
     "@tiptap/y-tiptap": "^3.3.1"
   },
   "devDependencies": {
