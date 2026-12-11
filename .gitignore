@@ -36,6 +36,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# next.js agent rules
+AGENTS.md
+
 # dexie-cloud
 dexie-cloud.key
 dexie-cloud.json
