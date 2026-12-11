@@ -72,7 +72,7 @@
   },
   "overrides": {
     "postcss": "^8.5.34",
-    "cross-spawn": "^7.1.2",
+    "cross-spawn": "^8.0.0",
     "ws": "^8.23.2",
     "minimatch": "^11.0.12"
   },
