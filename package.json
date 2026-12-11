@@ -74,7 +74,7 @@
     "postcss": "^8.5.34",
     "cross-spawn": "^7.1.2",
     "ws": "^8.23.2",
-    "minimatch": "^11.0.10"
+    "minimatch": "^11.0.12"
   },
   "engines": {
     "node": "^22.14.0 || >=24.0.0"
