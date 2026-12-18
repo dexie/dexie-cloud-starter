@@ -71,10 +71,11 @@
     "globals": "^17.14.0"
   },
   "overrides": {
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "cross-spawn": "^7.1.2",
-    "ws": "^8.23.2",
-    "minimatch": "^11.0.12"
+    "ws": "^8.23.3",
+    "minimatch": "^11.0.13",
+    "semver": "^6.3.2 || ^7.8.6"
   },
   "engines": {
     "node": "^22.14.0 || >=24.0.0"
